@@ -25,7 +25,7 @@ It covers product design, the development process, technical implementation, int
 
 It shares the brand colours and type system, but puts long-form reading first: a 40rem reading column, system sans-serif body text, 霞鹜文楷 (LXGW WenKai) headings, hairline dividers. The homepage's large-scale scrolling narrative animation is not brought in.
 
-The heading typeface is a separate subset: `journal-src/tools/build-kai-font.sh` collects characters from 「article titles + markdown headings at every level + fixed strings in templates」, and generates `journal-src/static/fonts/pebril-kai.woff2` (about 12KB) from the full LXGW WenKai 1.522. **After adding or renaming a heading, the script must be run again**, otherwise the new characters fall back to KaiTi. The Manrope used for Latin text reuses the site's self-hosted `/assets/fonts/manrope.css`.
+The heading typeface is a separate subset: `tools/build-kai-font.sh` collects characters from 「article titles + markdown headings at every level + fixed strings in templates」, and generates `journal-src/static/fonts/pebril-kai.woff2` (about 12KB) from the full LXGW WenKai 1.522. **After adding or renaming a heading, the script must be run again**, otherwise the new characters fall back to KaiTi. The Manrope used for Latin text reuses the site's self-hosted `/assets/fonts/manrope.css`.
 
 ## Editorial stance
 
