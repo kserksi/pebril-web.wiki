@@ -1,6 +1,8 @@
 # Local Photo Demo
 
-[Wiki home](Home) · [Previous page](10-Timeline-Exploration) · [Next page](12-Design-System)
+[10 Timeline Exploration](10-Timeline-Exploration) · [Home](Home) · [12 Design System](12-Design-System)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 9 of the original white paper. The original's confirmed, candidate and to be verified statuses are retained.
 
@@ -52,4 +54,4 @@ The supplied 25 WebP images remain the complete default sample pool, with the fi
 
 ---
 
-[Wiki home](Home) · [Previous page](10-Timeline-Exploration) · [Next page](12-Design-System)
+[10 Timeline Exploration](10-Timeline-Exploration) · [Home](Home) · [12 Design System](12-Design-System)

@@ -1,6 +1,8 @@
 # Currently Confirmed and To-Be-Verified Items
 
-[Wiki home](Home) · [Previous page](16-Footer) · [Next page](18-Acceptance-Criteria)
+[16 Footer](16-Footer) · [Home](Home) · [18 Acceptance Criteria](18-Acceptance-Criteria)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 15 of the original white paper. The original's confirmed, candidate and to-be-verified statuses are retained.
 
@@ -108,4 +110,4 @@ Owner correction (2026-11-01): the Prelude note "向下，慢慢展开 ↓" (scr
 
 ---
 
-[Wiki home](Home) · [Previous page](16-Footer) · [Next page](18-Acceptance-Criteria)
+[16 Footer](16-Footer) · [Home](Home) · [18 Acceptance Criteria](18-Acceptance-Criteria)

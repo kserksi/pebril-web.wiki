@@ -1,6 +1,8 @@
 # Design Acceptance Criteria
 
-[Wiki Home](Home) · [Previous page](17-Design-Status) · [Next page](19-Narrative-Coda)
+[17 Design Status](17-Design-Status) · [Home](Home) · [19 Narrative Coda](19-Narrative-Coda)
+
+
 
 > Source: Official Website Design White Paper v0.3 · Chapter 16 of the original white paper. The confirmed, candidate, and to be verified statuses of the original text are retained.
 
@@ -32,4 +34,4 @@ Eleventh, lightweight association. By default the second screen conveys the rela
 
 ---
 
-[Wiki Home](Home) · [Previous page](17-Design-Status) · [Next page](19-Narrative-Coda)
+[17 Design Status](17-Design-Status) · [Home](Home) · [19 Narrative Coda](19-Narrative-Coda)

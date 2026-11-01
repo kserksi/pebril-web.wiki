@@ -1,6 +1,8 @@
 # Second screen: time roaming
 
-[Wiki home](Home) · [Previous page](09-Willow-and-Stream) · [Next page](11-Local-Photo-Demo)
+[09 Willow and Stream](09-Willow-and-Stream) · [Home](Home) · [11 Local Photo Demo](11-Local-Photo-Demo)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 8 of the original white paper. The original's confirmed, candidate and to-be-verified statuses are retained.
 
@@ -100,4 +102,4 @@ Overlapping multiple tags on the time axis, Focused tags and the related explora
 
 ---
 
-[Wiki home](Home) · [Previous page](09-Willow-and-Stream) · [Next page](11-Local-Photo-Demo)
+[09 Willow and Stream](09-Willow-and-Stream) · [Home](Home) · [11 Local Photo Demo](11-Local-Photo-Demo)

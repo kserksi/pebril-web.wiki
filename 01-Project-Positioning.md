@@ -1,6 +1,8 @@
 # Project Positioning
 
-[Wiki home](Home) · [Next page](02-Design-Philosophy)
+[Home](Home) · [Home](Home) · [02 Design Philosophy](02-Design-Philosophy)
+
+
 
 > Source: official website design white paper v0.3 · Chapter 1 of the original white paper. The confirmed, candidate, and to be verified statuses of the original text are retained.
 
@@ -24,4 +26,4 @@ The home page is a continuously scrolling single page, and does not adopt a stru
 
 ---
 
-[Wiki home](Home) · [Next page](02-Design-Philosophy)
+[Home](Home) · [Home](Home) · [02 Design Philosophy](02-Design-Philosophy)

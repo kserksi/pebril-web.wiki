@@ -1,6 +1,8 @@
 # Unified Design System
 
-[Wiki home](Home) · [Previous page](11-Local-Photo-Demo) · [Next page](13-Journal)
+[11 Local Photo Demo](11-Local-Photo-Demo) · [Home](Home) · [13 Journal](13-Journal)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 10 of the original white paper. The original's confirmed, candidate and to be verified statuses are retained.
 
@@ -84,4 +86,4 @@ Do not create multiple complete sets of pages just because there are many kinds 
 
 ---
 
-[Wiki home](Home) · [Previous page](11-Local-Photo-Demo) · [Next page](13-Journal)
+[11 Local Photo Demo](11-Local-Photo-Demo) · [Home](Home) · [13 Journal](13-Journal)

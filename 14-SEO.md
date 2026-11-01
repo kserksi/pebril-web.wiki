@@ -1,6 +1,8 @@
 # SEO and Content Discoverability
 
-[Wiki home](Home) · [Previous page](13-Journal) · [Next page](15-Responsive-and-Accessibility)
+[13 Journal](13-Journal) · [Home](Home) · [15 Responsive and Accessibility](15-Responsive-and-Accessibility)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 12 of the original white paper. The original's confirmed, candidate and to-be-verified statuses are retained.
 
@@ -29,7 +31,6 @@ Crawling configuration for search engines and applicable AI search crawlers.
 The Journal mainly carries the accumulation of content with long-term value.
 
 No invented features, user reviews or commercial results that have not been released.
-
 
 ## Local implementation · 2026-10-25
 
@@ -61,4 +62,4 @@ Reference: [Google developer guidance](https://developers.google.com/search/docs
 
 ---
 
-[Wiki home](Home) · [Previous page](13-Journal) · [Next page](15-Responsive-and-Accessibility)
+[13 Journal](13-Journal) · [Home](Home) · [15 Responsive and Accessibility](15-Responsive-and-Accessibility)

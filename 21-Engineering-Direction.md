@@ -1,6 +1,8 @@
 # Engineering Principles and Technical Direction
 
-[Wiki home](Home) · [Sources and maintenance](Maintenance-Guide)
+[20 Origin and Philosophy](20-Origin-and-Philosophy) · [Home](Home) · [22 Long Term Roadmap](22-Long-Term-Roadmap)
+
+
 
 > Long-term product vision section. Source: a dated snapshot of design-philosophy.md; the English original is retained so that translation does not introduce scope changes. Vision is not equivalent to implemented features or release commitments; delivery scope is still determined by the maintenance specifications of the development repository.
 
@@ -33,3 +35,7 @@ An independent client must not acquire a route around those rules. Technical ope
 Pebril should remain useful in resource-constrained environments and coexist with blogs, databases, and other services.
 
 Under pressure, use backpressure, bounded concurrency, and paused admission to protect existing work and data. Do not consume host resources without restraint. Support for modest hardware must be established through measurement; it is not a blanket promise of performance or immunity from out-of-memory failures.
+
+---
+
+[20 Origin and Philosophy](20-Origin-and-Philosophy) · [Home](Home) · [22 Long Term Roadmap](22-Long-Term-Roadmap)

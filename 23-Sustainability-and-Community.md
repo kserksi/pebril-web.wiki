@@ -1,6 +1,8 @@
 # Sustainability and Community Vision
 
-[Wiki home](Home) · [Sources and maintenance](Maintenance-Guide)
+[22 Long Term Roadmap](22-Long-Term-Roadmap) · [Home](Home) · [24 Design System Spec](24-Design-System-Spec)
+
+
 
 > Long-term product vision section. Source: a dated snapshot of design-philosophy.md; the English original is retained so that translation does not introduce scope changes. Vision is not equivalent to implemented features or release commitments; delivery scope is still determined by the maintenance specifications of the development repository.
 
@@ -27,3 +29,7 @@ It need not belong to one person or become exactly what anyone once prescribed. 
 **A pebble to hold our memories. A small light to guide us home.**
 
 May Pebril begin with a glimmer and grow freely.
+
+---
+
+[22 Long Term Roadmap](22-Long-Term-Roadmap) · [Home](Home) · [24 Design System Spec](24-Design-System-Spec)

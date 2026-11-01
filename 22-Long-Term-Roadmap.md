@@ -1,6 +1,8 @@
 # Long-Term Roadmap Vision
 
-[Wiki home](Home) · [Sources and maintenance](Maintenance-Guide)
+[21 Engineering Direction](21-Engineering-Direction) · [Home](Home) · [23 Sustainability and Community](23-Sustainability-and-Community)
+
+
 
 > Long-term product vision section. Source: a dated snapshot of design-philosophy.md; the English original is retained so that translation does not introduce scope changes. Vision is not equivalent to implemented features or release commitments; delivery scope is still determined by the maintenance specifications of the development repository.
 
@@ -77,3 +79,7 @@ Each direction needs requirements research, security review, and technical valid
 The founder carries the initial development and maintenance responsibility. As trusted contributors establish the ability to govern the project, code review, release, and decision-making responsibilities can gradually broaden.
 
 Independent community governance is a possible destination, with the founder continuing as an ordinary contributor. There is no deadline for that transition. Openness should not become a reason to transfer sensitive authority before the community is ready.
+
+---
+
+[21 Engineering Direction](21-Engineering-Direction) · [Home](Home) · [23 Sustainability and Community](23-Sustainability-and-Community)

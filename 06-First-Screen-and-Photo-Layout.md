@@ -1,6 +1,8 @@
 # First Screen: Album Title Page
 
-[Wiki home](Home) · [Previous page](05-Homepage-Narrative) · [Next page](07-Scroll-Storyboard)
+[05 Homepage Narrative](05-Homepage-Narrative) · [Home](Home) · [07 Scroll Storyboard](07-Scroll-Storyboard)
+
+
 
 > Source: official website design whitepaper v0.3 · Chapter 6 of the original whitepaper. The original text's confirmed, candidate and to-be-verified statuses are preserved.
 
@@ -132,4 +134,4 @@ Owner correction implemented on 2026-10-25: autonomous right-to-left flow contin
 
 ---
 
-[Wiki home](Home) · [Previous page](05-Homepage-Narrative) · [Next page](07-Scroll-Storyboard)
+[05 Homepage Narrative](05-Homepage-Narrative) · [Home](Home) · [07 Scroll Storyboard](07-Scroll-Storyboard)

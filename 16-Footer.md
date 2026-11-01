@@ -1,6 +1,8 @@
 # Footer
 
-[Wiki home](Home) · [Previous page](15-Responsive-and-Accessibility) · [Next page](17-Design-Status)
+[15 Responsive and Accessibility](15-Responsive-and-Accessibility) · [Home](Home) · [17 Design Status](17-Design-Status)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 14 of the original white paper. The original's confirmed, candidate and to-be-verified statuses are retained.
 
@@ -28,8 +30,10 @@ Owner-confirmed destinations: Journal `/journal`; X `https://x.com/pebril_dev`; 
 
 ---
 
-[Wiki home](Home) · [Previous page](15-Responsive-and-Accessibility) · [Next page](17-Design-Status)
-
 Owner correction (2026-10-25): the ripple status is visually clipped instead of adding explanatory phrases such as hover/click feedback to the footer. Pointer, touch and keyboard actions still produce the same photo/wave response; equivalent status remains available to assistive technology. The copyright and privacy controls remain visible and the legal band stays compact.
 
 Project actions now respond with a restrained lift and tint on hover or keyboard focus, then a small settling/press response on activation. The prototype uses 220 ms transitions, approximately 2 px lift and a 0.985 press scale, without bounce or continuous decorative animation. Reduced motion keeps color/focus feedback and omits displacement. Destinations and rounded-square geometry are unchanged.
+
+---
+
+[15 Responsive and Accessibility](15-Responsive-and-Accessibility) · [Home](Home) · [17 Design Status](17-Design-Status)

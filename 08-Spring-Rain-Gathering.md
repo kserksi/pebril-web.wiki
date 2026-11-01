@@ -1,6 +1,8 @@
 # 7.3 Spring Rain to River — 春雨成河: Gathering Keyframes and Data Boundaries (v0.3 motion supplement)
 
-[Wiki Home](Home) · [Previous Page](07-Scroll-Storyboard) · [Next Page](09-Willow-and-Stream)
+[07 Scroll Storyboard](07-Scroll-Storyboard) · [Home](Home) · [09 Willow and Stream](09-Willow-and-Stream)
+
+
 
 > Source: Official website design white paper v0.3 · Section 7.3 of the original white paper. The original text's confirmed, candidate and to-be-verified statuses are preserved.
 
@@ -58,8 +60,6 @@ The actual calculation basis of the about 20% overlap (projected or visible area
 
 ---
 
-[Wiki Home](Home) · [Previous Page](07-Scroll-Storyboard) · [Next Page](09-Willow-and-Stream)
-
 ## Owner caption-container correction · 2026-10-25
 
 Each collection's date/count now has its own bounded responsive caption inside the collection control. During formation, the caption gradually emerges upward from behind that stack; the photograph envelope, rather than a detached page heading, is its visual origin. The prototype uses gathering progress 65–100% for opacity and an offset relative to the caption's own height. It reaches its settled position above the stack and fades there during exit, without falling back into the photographs. Reverse scrolling restores the same caption state, and reduced motion uses the settled static placement. Date semantics, actual member counts and opening the full collection remain unchanged.
@@ -69,3 +69,7 @@ Each collection's date/count now has its own bounded responsive caption inside t
 Gathering now captures the current visible river context when collection formation starts. Within each real collection, visible members are promoted into the preview, led by the photograph nearest the viewport center; remaining members follow in their existing source order. A visible member beyond the five-photo foreground limit may become the leader without dropping full membership. The central visible photograph also selects the initial collection/date for the ruler, so the sequence need not begin at the earliest sample date.
 
 This is deterministic presentation ordering, not reassignment of photos, invented dates or new collection membership. The chosen ordering remains fixed during held/reversed gathering, and source nodes keep their actual identities. Opening the collection uses that same complete ordered member list so the enlarged photograph matches its current leader. Re-entering from the river may capture a new visible context after the source pool has continued flowing.
+
+---
+
+[07 Scroll Storyboard](07-Scroll-Storyboard) · [Home](Home) · [09 Willow and Stream](09-Willow-and-Stream)

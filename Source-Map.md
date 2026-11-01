@@ -1,6 +1,8 @@
 # Source Map
 
-[Wiki home](Home) · [Maintenance Guide](Maintenance-Guide)
+[Change Log](Change-Log) · [Home](Home) · [Maintenance Guide](Maintenance-Guide)
+
+
 
 ## Official Site White Paper v0.3
 
@@ -44,3 +46,7 @@ Original snapshot. All seven sections are retained; the vision has not been rewr
 ## Legacy Consolidated Draft
 
 Historical archive is for traceability only. For items the old draft left pending because it lacked the original white paper text, the current Wiki is authoritative.
+
+---
+
+[Change Log](Change-Log) · [Home](Home) · [Maintenance Guide](Maintenance-Guide)

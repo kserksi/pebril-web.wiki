@@ -1,6 +1,8 @@
 # Change Log
 
-[Back to home](Home) · [Maintenance Guide](Maintenance-Guide)
+[24 Design System Spec](24-Design-System-Spec) · [Home](Home) · [Source Map](Source-Map)
+
+
 
 ## 2026-11-01 · Site icon, 404 page and repository conventions
 
@@ -181,3 +183,7 @@ The site, journal, docs and QA/tool chain moved into a standalone repository (pr
 - Retained original snapshots of the two user-specified sources; the early consolidated draft was archived, and its original path became a Wiki entry point.
 - Filled in content missing from the old consolidated draft, including body and functional typefaces, candidate colour values, photo exposure and the envelope, real-time-data rules, the local photo demo, Journal and SEO.
 - This was a documentation-organisation change; the original white paper's design status was not adjusted, and no product or prototype acceptance was performed.
+
+---
+
+[24 Design System Spec](24-Design-System-Spec) · [Home](Home) · [Source Map](Source-Map)

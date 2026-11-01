@@ -1,6 +1,8 @@
 # Performance, Responsiveness and Accessibility
 
-[Wiki home](Home) · [Previous page](14-SEO) · [Next page](16-Footer)
+[14 SEO](14-SEO) · [Home](Home) · [16 Footer](16-Footer)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 13 of the original white paper. The original's confirmed, candidate and to-be-verified statuses are retained.
 
@@ -102,10 +104,12 @@ The completeness of animation and adaptation is judged by real testing and inter
 
 ---
 
-[Wiki home](Home) · [Previous page](14-SEO) · [Next page](16-Footer)
-
 ## Local motion/focus correction · 2026-10-25
 
 Pointer focus and mobile tap highlights no longer use a default black selection frame. Keyboard focus remains visible in the existing mineral-blue accent, including generic tabindex regions, and text selection uses a restrained mist tint. This changes focus appearance, not keyboard reachability or text selectability.
 
 Viewer opening, changing and dismissal share a cancellable native motion lifecycle. Background blur follows opening/closing; reduced motion presents a static modal and immediate photo changes/dismissal. Floating cue content moves inside a stable hit area. The viewer preserves focus return, endpoint-keyboard browsing and immediate cleanup on fallback, page exit or source reset.
+
+---
+
+[14 SEO](14-SEO) · [Home](Home) · [16 Footer](16-Footer)

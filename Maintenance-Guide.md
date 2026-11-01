@@ -1,6 +1,7 @@
 # Wiki Maintenance Guide
 
-[Wiki home](Home) · [Source Map](Source-Map) · [Changelog](Change-Log)
+[Source Map](Source-Map) · [Home](Home)
+
 
 ## Source Authority and Scope
 
@@ -43,3 +44,7 @@ For example, "an average micro-motion of 2–4 seconds" is a prototype starting 
 5. Source snapshots and historical drafts remain unchanged. When a new version of the white paper is received again, save a snapshot of the new version, then merge item by item, so as not to overwrite historical sources.
 
 The Wiki is a set of local Markdown files that can be browsed and maintained with any Markdown-capable editor; no separate Wiki service is deployed, and no additional runtime dependency has been introduced.
+
+---
+
+[Source Map](Source-Map) · [Home](Home)

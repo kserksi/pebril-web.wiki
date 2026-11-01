@@ -1,6 +1,8 @@
 # Homepage Overall Narrative
 
-[Wiki home](Home) · [Previous page](04-Visual-Baseline) · [Next page](06-First-Screen-and-Photo-Layout)
+[04 Visual Baseline](04-Visual-Baseline) · [Home](Home) · [06 First Screen and Photo Layout](06-First-Screen-and-Photo-Layout)
+
+
 
 > Source: official website design whitepaper v0.3 · Chapter 5 of the original whitepaper. The original text's confirmed, candidate and to-be-verified statuses are preserved.
 
@@ -26,4 +28,4 @@ From the second screen to the footer, the already formed structure gradually rec
 
 ---
 
-[Wiki home](Home) · [Previous page](04-Visual-Baseline) · [Next page](06-First-Screen-and-Photo-Layout)
+[04 Visual Baseline](04-Visual-Baseline) · [Home](Home) · [06 First Screen and Photo Layout](06-First-Screen-and-Photo-Layout)

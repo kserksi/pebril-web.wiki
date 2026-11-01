@@ -1,6 +1,8 @@
 # Journal Design
 
-[Wiki home](Home) · [Previous page](12-Design-System) · [Next page](14-SEO)
+[12 Design System](12-Design-System) · [Home](Home) · [14 SEO](14-SEO)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 11 of the original white paper; rewritten on 2026-11-01 to match the actual implementation.
 
@@ -45,4 +47,4 @@ Journal pages carry no scripts (CSP `script-src 'none'`), reference only first-p
 
 ---
 
-[Wiki home](Home) · [Previous page](12-Design-System) · [Next page](14-SEO)
+[12 Design System](12-Design-System) · [Home](Home) · [14 SEO](14-SEO)

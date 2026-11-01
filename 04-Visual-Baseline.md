@@ -1,6 +1,8 @@
 # Visual Design Baseline
 
-[Wiki home](Home) · [Previous page](03-Brand-and-Copy) · [Next page](05-Homepage-Narrative)
+[03 Brand and Copy](03-Brand-and-Copy) · [Home](Home) · [05 Homepage Narrative](05-Homepage-Narrative)
+
+
 
 > Source: official site design white paper v0.3 · Chapter 4 of the original white paper. The original's confirmed, candidate and to-be-verified statuses are retained.
 
@@ -69,4 +71,4 @@ Type roles are managed centrally; actual weights, letter spacing and font-loadin
 
 ---
 
-[Wiki home](Home) · [Previous page](03-Brand-and-Copy) · [Next page](05-Homepage-Narrative)
+[03 Brand and Copy](03-Brand-and-Copy) · [Home](Home) · [05 Homepage Narrative](05-Homepage-Narrative)

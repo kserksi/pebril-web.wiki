@@ -1,6 +1,8 @@
 # Coda
 
-[Wiki Home](Home) · [Previous page](18-Acceptance-Criteria)
+[18 Acceptance Criteria](18-Acceptance-Criteria) · [Home](Home) · [20 Origin and Philosophy](20-Origin-and-Philosophy)
+
+
 
 > Source: Official Website Design White Paper v0.3 · Chapter 17 of the original white paper. The confirmed, candidate, and to be verified statuses of the original text are retained.
 
@@ -32,4 +34,4 @@ Building on the complete six-stage scroll narrative, brand visuals, typography, 
 
 ---
 
-[Wiki Home](Home) · [Previous page](18-Acceptance-Criteria)
+[18 Acceptance Criteria](18-Acceptance-Criteria) · [Home](Home) · [20 Origin and Philosophy](20-Origin-and-Philosophy)

@@ -1,6 +1,8 @@
 # Product Origin and Philosophy
 
-[Wiki home](Home) · [Sources and maintenance](Maintenance-Guide)
+[19 Narrative Coda](19-Narrative-Coda) · [Home](Home) · [21 Engineering Direction](21-Engineering-Direction)
+
+
 
 > Long-term product vision section. Source: a dated snapshot of design-philosophy.md; the English original is retained so that translation does not introduce scope changes. Vision is not equivalent to implemented features or release commitments; delivery scope is still determined by the maintenance specifications of the development repository.
 
@@ -67,3 +69,7 @@ Openness means giving people freedom within dependable rules.
 ### Community over Ownership
 
 One person may create Pebril, but the project should not remain confined to that person's imagination. When a trusted contributor community can govern it responsibly, stewardship should be able to move toward that community.
+
+---
+
+[19 Narrative Coda](19-Narrative-Coda) · [Home](Home) · [21 Engineering Direction](21-Engineering-Direction)

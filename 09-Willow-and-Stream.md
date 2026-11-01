@@ -1,6 +1,8 @@
 # 7.4 Willow & Stream — Willow Tips and Stream: exit afterglow and tiered feedback (v0.3 motion supplement)
 
-[Wiki home](Home) · [Previous page](08-Spring-Rain-Gathering) · [Next page](10-Timeline-Exploration)
+[08 Spring Rain Gathering](08-Spring-Rain-Gathering) · [Home](Home) · [10 Timeline Exploration](10-Timeline-Exploration)
+
+
 
 > Source: official site design white paper v0.3 · Section 7.4 of the original white paper. The original's confirmed, candidate and to-be-verified statuses are retained.
 
@@ -58,10 +60,12 @@ A genuine exploration interval now precedes the one-height exit. The accepted ga
 
 ---
 
-[Wiki home](Home) · [Previous page](08-Spring-Rain-Gathering) · [Next page](10-Timeline-Exploration)
-
 ## Owner single-photo interaction correction · 2026-10-25
 
 The latest owner requirement makes an individual displayed photograph the unit of pointer, touch and keyboard feedback. Activating or brushing one photograph perturbs only that photograph; membership in the same collection must not move its peers. Other photos continue their existing river motion. The earlier collection-wide prototype disturbance is superseded.
 
 Environmental timing and active disturbances are now keyed per card, without retaining removed cards. A photo still generates a bounded local wave packet at its own horizontal location, and the existing local propagation/decay rules remain. Reverse scrolling clears autonomous state. The browser regression compares an actual single-photo click against an untouched trajectory and includes other members of the same collection, distinguishing intended river flow from accidental shared activation.
+
+---
+
+[08 Spring Rain Gathering](08-Spring-Rain-Gathering) · [Home](Home) · [10 Timeline Exploration](10-Timeline-Exploration)

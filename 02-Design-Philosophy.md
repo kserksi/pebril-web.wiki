@@ -1,6 +1,8 @@
 # Core Design Philosophy
 
-[Wiki home](Home) · [Previous page](01-Project-Positioning) · [Next page](03-Brand-and-Copy)
+[01 Project Positioning](01-Project-Positioning) · [Home](Home) · [03 Brand and Copy](03-Brand-and-Copy)
+
+
 
 > Source: official website design white paper v0.3 · Chapter 2 of the original white paper. The confirmed, candidate, and to be verified statuses of the original text are retained.
 
@@ -38,4 +40,4 @@ Take the implementation and long-term maintenance costs of an independent develo
 
 ---
 
-[Wiki home](Home) · [Previous page](01-Project-Positioning) · [Next page](03-Brand-and-Copy)
+[01 Project Positioning](01-Project-Positioning) · [Home](Home) · [03 Brand and Copy](03-Brand-and-Copy)

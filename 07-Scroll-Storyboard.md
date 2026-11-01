@@ -1,6 +1,8 @@
 # Memory in Motion: Six-Phase Storyboard and Scroll Behavior
 
-[Wiki Home](Home) · [Previous Page](06-First-Screen-and-Photo-Layout) · [Next Page](08-Spring-Rain-Gathering)
+[06 First Screen and Photo Layout](06-First-Screen-and-Photo-Layout) · [Home](Home) · [08 Spring Rain Gathering](08-Spring-Rain-Gathering)
+
+
 
 > Source: Official website design white paper v0.3 · Chapter 7 of the original white paper. The original text's confirmed, candidate and to-be-verified statuses are preserved.
 
@@ -170,4 +172,4 @@ The specific scroll intervals, easing curves, movement paths and time ratios rem
 
 ---
 
-[Wiki Home](Home) · [Previous Page](06-First-Screen-and-Photo-Layout) · [Next Page](08-Spring-Rain-Gathering)
+[06 First Screen and Photo Layout](06-First-Screen-and-Photo-Layout) · [Home](Home) · [08 Spring Rain Gathering](08-Spring-Rain-Gathering)

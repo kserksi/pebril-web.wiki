@@ -1,6 +1,8 @@
 # Pebril General Design Specification
 
-[Wiki Home](Home) · [Previous page](23-Sustainability-and-Community) · [Design System](12-Design-System)
+[23 Sustainability and Community](23-Sustainability-and-Community) · [Home](Home) · [Change Log](Change-Log)
+
+
 
 > Number PEB-DES-SYSTEM-001 · v0.1 · 2026-11-01
 > Status: **actionable draft**. Most values are taken from the currently shipped site and Journal implementation and can be referenced directly by the parent project (the application interface). Three kinds of content must be read differently, and each is marked in place in the body: **proposal** (semantic colors, filled primary button) — the values stay within this hue family and their contrast has been checked, but owner approval is required; **to be defined** (tables, form validation, notifications, sidebar, dark mode) — the site has no corresponding form, so derivation constraints are given rather than finished artifacts; **implemented** — everything else, which can be copied directly.
@@ -610,4 +612,4 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 ---
 
-[Wiki Home](Home) · [Previous page](23-Sustainability-and-Community) · [Design System](12-Design-System)
+[23 Sustainability and Community](23-Sustainability-and-Community) · [Home](Home) · [Change Log](Change-Log)
