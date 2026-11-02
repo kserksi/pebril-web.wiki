@@ -60,5 +60,6 @@ This section preserves the English originals as provided. It describes product p
 - [Maintenance Guide](Maintenance-Guide): authoritative sources, page maintenance rules, status and change process.
 - [Source Map](Source-Map): the mapping from the original white paper's chapters to the Wiki pages.
 - [Change Log](Change-Log): this split and subsequent substantive changes.
+- Chinese versions of these pages are archived in the repository under [`zh-hans/`](https://github.com/kserksi/pebril-web/tree/dev/zh-hans); the English pages here are authoritative.
 - Original snapshots: Website White Paper v0.3, Product Design Philosophy. Snapshots are for cross-checking only and are not maintained as a second copy alongside the Wiki.
 - Early consolidated draft: a historical working draft from before the original text was filled in, and not a current design basis.
